@@ -61,7 +61,9 @@ small{color:var(--soft)}
 </main>
 <script>
 (function(){
-  var en = !/^ko/i.test(navigator.language || 'ko');
+  // 받는 사람 기기 언어 목록에 한국어가 하나라도 있거나, 한국어로 보낸 링크(l=ko)면 한국어
+  var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).join(',');
+  var en = !(/(^|,)ko/i.test(langs) || /[?&]l=ko/.test(location.search));
   document.documentElement.lang = en ? 'en' : 'ko';
   document.querySelectorAll('[data-ko]').forEach(function(el){ el.textContent = el.getAttribute(en ? 'data-en' : 'data-ko'); });
   document.querySelectorAll('[data-ko-html]').forEach(function(el){ el.innerHTML = el.getAttribute(en ? 'data-en-html' : 'data-ko-html'); });
