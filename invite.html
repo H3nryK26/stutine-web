@@ -69,7 +69,8 @@ small{color:var(--soft)}
   document.querySelectorAll('[data-ko-html]').forEach(function(el){ el.innerHTML = el.getAttribute(en ? 'data-en-html' : 'data-ko-html'); });
   if (en) document.title = "You're invited to Stutine";
   var m = location.search.match(/[?&]c=([^&#]+)/);
-  var code = m ? decodeURIComponent(m[1]).trim().toUpperCase() : '';
+  var code = '';
+  try { code = m ? decodeURIComponent(m[1]).trim().toUpperCase() : ''; } catch (e) { code = ''; }
   if (!/^TINI-[A-Z0-9]{6}$/.test(code)) code = '';
   var open = document.getElementById('open');
   open.href = 'stutine://invite' + (code ? '?c=' + encodeURIComponent(code) : '');
