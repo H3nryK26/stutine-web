@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스터틴 친구 초대 · Stutine</title>
+<meta name="description" content="거북이 틴이와 함께 공부 루틴을 만들어요. 초대 코드로 친구가 되면 둘 다 스티커 3장!">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stutine 스터틴">
+<meta property="og:title" content="스터틴에 초대받았어요 💚">
+<meta property="og:description" content="거북이 틴이와 함께 공부 루틴 만들기! 초대 코드로 친구가 되면 둘 다 스티커 3장을 받아요.">
+<meta property="og:image" content="https://stutine.lentecraft.com/og-invite.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:url" content="https://stutine.lentecraft.com/invite.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#FFF9F2;--card:#FFFFFF;--ink:#3A3330;--soft:#7A6F69;--line:#F0E4D8;--accent:#E8798F;--link:#C24D68}
+@media (prefers-color-scheme:dark){:root{--bg:#1E1A18;--card:#2A2522;--ink:#F3ECE6;--soft:#B8ADA6;--line:#3A332F;--accent:#F2A0B2;--link:#F5AFC0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header img{width:48px;height:48px;border-radius:12px}
+header a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px}
+nav{margin:4px 0 24px;font-size:14px;color:var(--soft)}
+nav a{color:var(--soft);margin-right:12px}
+h1{font-size:26px;margin:8px 0 4px}
+.updated{color:var(--soft);font-size:14px;margin:0 0 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:0 0 12px}
+h2{font-size:17px;margin:0 0 8px;color:var(--accent)}
+p{margin:0 0 8px}
+ul{margin:0 0 8px;padding-left:20px}
+a{color:var(--link)}
+ol.steps{padding-left:22px}
+.cards{display:grid;gap:12px}
+.cards a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;font-size:17px;margin-bottom:2px}
+.cards a span{color:var(--soft);font-size:14px}
+footer{margin-top:32px;color:var(--soft);font-size:13px}
+
+.hero{text-align:center;padding:12px 0 4px}.hero img{width:96px;height:96px;border-radius:22px}
+.code{font:800 28px/1.2 ui-monospace,Menlo,monospace;letter-spacing:2px;text-align:center;background:var(--card);border:2px dashed var(--accent);border-radius:16px;padding:16px;margin:12px 0 8px}
+.btn{display:block;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none;margin:10px 0;border:2px solid var(--accent);color:var(--ink);background:var(--card)}
+.btn.main{background:var(--accent);color:#fff}
+small{color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><img src="icon.png" alt=""><h1 data-ko="스터틴에 초대받았어요!" data-en="You're invited to Stutine!">스터틴에 초대받았어요!</h1>
+<p class="updated" data-ko="거북이 틴이와 함께 공부 루틴을 만들어요. 초대 코드로 친구가 되면 둘 다 스티커 3장을 받아요." data-en="Build a study routine with Tini the turtle. Become friends with the invite code and you both get 3 stickers.">거북이 틴이와 함께 공부 루틴을 만들어요. 초대 코드로 친구가 되면 둘 다 스티커 3장을 받아요.</p></div>
+<div id="codebox" hidden><div class="code" id="code"></div><a class="btn" href="#" id="copy" data-ko="코드 복사" data-en="Copy code">코드 복사</a></div>
+<a class="btn main" href="#" id="open" data-ko="앱에서 열기 (코드 자동 입력)" data-en="Open in the app (code filled in)">앱에서 열기 (코드 자동 입력)</a>
+<a class="btn" href="https://apps.apple.com/app/id6845777957" id="ios" data-ko="App Store에서 받기" data-en="Get it on the App Store">App Store에서 받기</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.stutine.app" id="android" data-ko="Google Play에서 받기" data-en="Get it on Google Play">Google Play에서 받기</a>
+<section><ol class="steps" data-ko-html="<li>앱을 설치하고 처음 설정을 마쳐요.</li><li>이 페이지로 돌아와 <b>앱에서 열기</b>를 누르면 친구 화면에 코드가 들어가요.</li><li>로그인한 뒤 <b>요청</b>을 누르면 끝! 친구가 수락하면 스티커를 받아요.</li>" data-en-html="<li>Install the app and finish the first setup.</li><li>Come back here and tap <b>Open in the app</b> to fill in the code on the Friends screen.</li><li>Sign in and tap <b>Send</b>. Once your friend accepts, you both get stickers.</li>"></ol>
+<small data-ko="앱에서 열기가 안 되면 앱의 내 정보 › 친구 화면에 코드를 직접 입력해 주세요." data-en="If opening doesn't work, enter the code on Me › Friends in the app.">앱에서 열기가 안 되면 앱의 내 정보 › 친구 화면에 코드를 직접 입력해 주세요.</small></section>
+<footer>Stutine · <a href="./">stutine.lentecraft.com</a><br>© 2026 Lente Craft. All rights reserved.</footer>
+</main>
+<script>
+(function(){
+  var en = !/^ko/i.test(navigator.language || 'ko');
+  document.documentElement.lang = en ? 'en' : 'ko';
+  document.querySelectorAll('[data-ko]').forEach(function(el){ el.textContent = el.getAttribute(en ? 'data-en' : 'data-ko'); });
+  document.querySelectorAll('[data-ko-html]').forEach(function(el){ el.innerHTML = el.getAttribute(en ? 'data-en-html' : 'data-ko-html'); });
+  if (en) document.title = "You're invited to Stutine";
+  var m = location.search.match(/[?&]c=([^&#]+)/);
+  var code = m ? decodeURIComponent(m[1]).trim().toUpperCase() : '';
+  if (!/^TINI-[A-Z0-9]{6}$/.test(code)) code = '';
+  var open = document.getElementById('open');
+  open.href = 'stutine://invite' + (code ? '?c=' + encodeURIComponent(code) : '');
+  if (code) {
+    document.getElementById('codebox').hidden = false;
+    document.getElementById('code').textContent = code;
+    document.getElementById('copy').onclick = function(e){ e.preventDefault(); var b = this;
+      (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).then(function(){ b.textContent = en ? 'Copied!' : '복사했어요!'; }).catch(function(){ prompt(en ? 'Copy this code' : '코드를 복사하세요', code); }); };
+  }
+  var ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua)) document.getElementById('android').hidden = true;
+  else if (/Android/.test(ua)) document.getElementById('ios').hidden = true;
+})();
+</script>
+</body>
+</html>
